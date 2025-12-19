@@ -1,0 +1,42 @@
+├── .expo
+│  ├── devices.json
+│  └── README.md
+├── .gitignore
+├── App.js
+├── app.json
+├── assets
+│  ├── adaptive-icon.png
+│  ├── favicon.png
+│  ├── icon.png
+│  └── splash-icon.png
+├── firebase-debug.log
+├── index.js
+├── metro.config.js
+├── package-lock.json
+├── package.json
+├── project.tree
+├── src
+│  ├── api
+│  ├── components
+│  │  ├── LogoutButton.tsx
+│  │  └── RoleGuard.tsx
+│  ├── config
+│  │  └── firebase.ts
+│  ├── context
+│  ├── hooks
+│  │  └── useAuthRole.ts
+│  ├── lib
+│  │  └── auth.ts
+│  ├── navigation
+│  ├── screens
+│  │  ├── admin
+│  │  │  └── HomeScreen.tsx
+│  │  └── auth
+│  │    ├── LoginScreen.tsx
+│  │    └── RegisterScreen.tsx
+│  ├── services
+│  ├── store
+│  ├── types
+│  │  └── role.ts
+│  └── utils
+└── tsconfig.json
